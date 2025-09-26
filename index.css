@@ -2,20 +2,27 @@ body{
     background-image: url("./athem.png");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed
+    background-attachment: fixed;
+    align-items: center;
+    height: 100%;
 }
 
 #principal{
+    display: flex;
+    flex-direction: row;
     background-color: black;
-    margin: 10px;
-    margin-left: 600px;
+    margin-top: 80px;
+    margin-left: 800px;
+    padding: 2px;
     position: center;
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     align-items: center;
-    width: 350px;
+    width: 334px;
     height: 350px;
     border-radius: 5rem;
+    box-shadow: 2px 2px 2px 2px rgb(99, 167, 255);
+
 
 }
 
